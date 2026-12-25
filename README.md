@@ -1,169 +1,118 @@
-<h1 align="center">Hamit Can Fındık</h1>
-
 <p align="center">
-  <strong>QA Engineer · Test Automation · Product Development</strong>
+<a href="https://hamitcf.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Hamit Can Fındık, full-stack engineer and AI trainer. Pixel art of the Antalya coast above a yellow submarine that says: I design it. I build it. I ship it. hamitcf.com" width="100%">
+</picture></a>
 </p>
 
 <p align="center">
-  <a href="https://hamitcf.info">Portfolio</a>
-  ·
-  <a href="https://github.com/hamitcf1?tab=repositories">Projects</a>
+  <strong>Full-stack engineer &amp; AI trainer</strong> · Antalya, Türkiye · Available for work
 </p>
-
----
-
-## About Me
-
-I am a QA engineer and product developer based in Antalya, Türkiye.
-
-My main focus is building reliable software through **test automation, API testing, risk-based testing and practical quality engineering**. I also develop web applications, mobile products, internal tools and workflow automations using TypeScript, React, Expo, Supabase and Python.
-
-Alongside software engineering, I have several years of professional experience in hotel front-office operations and team leadership. This gives me direct knowledge of real operational workflows, user problems, financial processes and compliance-sensitive systems.
-
-I am particularly interested in projects where **quality engineering, product development and real business operations intersect**.
-
----
-
-## What I Work On
-
-* End-to-end test automation with Playwright
-* API and integration testing
-* Test planning, risk analysis and regression strategy
-* Web applications with React, Next.js and TypeScript
-* Mobile applications with Expo and React Native
-* Supabase, PostgreSQL and Firebase backends
-* Python scripts and internal productivity tools
-* n8n workflow and content automation
-* Hospitality and operational software
-
----
-
-## Selected Projects
-
-### [Relay](https://github.com/hamitcf1/Relay)
-
-A multi-tenant hotel operations platform designed around real front-office workflows.
-
-It includes shift handovers, guest requests, cash reconciliation, staff scheduling, role-based access, internal communication and hotel-specific data isolation.
-
-**Stack:** React, TypeScript, Firebase, Zustand, Tailwind CSS
-
----
-
-### [Holdout](https://github.com/hamitcf1/holdout)
-
-The public website for a competitive habit-building mobile application where users challenge each other, submit daily proof and verify progress.
-
-The broader product is being developed as a mobile application with Expo, React Native, Supabase and PostgreSQL.
-
-**Public repository:** Marketing, support, privacy and legal website
-**Product stack:** Expo, React Native, TypeScript, Supabase, React Query, Zustand
-
----
-
-### [AutoTyperPro](https://github.com/hamitcf1/AutoTyperPro)
-
-A configurable Python desktop application for automated text entry.
-
-It supports adjustable typing speeds, natural timing variations, newline handling, progress tracking and emergency stop controls.
-
-**Stack:** Python, CustomTkinter, keyboard automation
-
----
-
-## Quality Engineering
-
-My testing work includes:
-
-* UI and end-to-end automation
-* REST API testing
-* Authentication and authorization testing
-* Negative and edge-case testing
-* Cross-browser and responsive testing
-* Accessibility checks
-* Network inspection and request mocking
-* Test-data and environment management
-* CI/CD test execution
-* Defect investigation and reporting
-
-I prefer keeping automated tests inside the repositories they validate so that application code and test coverage evolve together.
-
----
-
-## Technology
-
-### Testing and Quality
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square\&logo=playwright\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square\&logo=selenium\&logoColor=white)
-
-### Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-
-### Web and Mobile
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square\&logo=expo\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-
-### Backend, Data and Automation
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square\&logo=n8n\&logoColor=white)
-
-### Delivery and Tooling
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square\&logo=cloudflare\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-
----
-
-## Domain Experience
-
-My hospitality background includes practical experience with:
-
-* Front-office and reception operations
-* Shift handovers and team coordination
-* Reservations and guest communication
-* Payment and cash processes
-* Incident and complaint management
-* Staff scheduling
-* Tour and transfer operations
-* Operational reporting and compliance
-
-This experience informs how I design and test operational software: around actual users, failure points and business consequences rather than isolated technical requirements.
-
----
-
-## Current Focus
-
-* Adding Playwright test coverage to my own web applications
-* Expanding API and integration testing across my projects
-* Developing the Holdout mobile application
-* Improving Relay’s test architecture and operational workflows
-* Building reusable automation systems with Python and n8n
-
----
-
-## Languages
-
-* Turkish — Native
-* English — Fluent
-* Russian — Learning
-
----
 
 <p align="center">
-  <a href="https://hamitcf.info">hamitcf.info</a>
+  <a href="https://hamitcf.com">Portfolio</a> ·
+  <a href="https://hamitcf.com/blog">Blog</a> ·
+  <a href="https://hamitcf.com/contact">Contact</a> ·
+  <a href="https://www.linkedin.com/in/hamitcf">LinkedIn</a> ·
+  <a href="https://x.com/hamitcf">X</a> ·
+  <a href="https://www.instagram.com/hamitcf/">Instagram</a>
 </p>
+
+I’m Hamit, an independent engineer. I design, build and test web and mobile products, from a hotel’s shift handover to a daily challenge between friends. I’ve also trained and evaluated AI models for more than two years.
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hamitcf.com/projects/holdout"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/holdout-dark.gif">
+  <img src="assets/holdout-light.gif" alt="Pixel art of two runners racing along the Antalya seafront beneath a versus scoreboard" width="100%">
+</picture></a>
+<h3>Holdout</h3>
+<sub>Mobile product · Social habits</sub>
+<p>Turn your habits into a 1v1 duel with friends. You both take on the same habit, show photo proof each day and see how the other is doing.</p>
+<p><sub>React Native · Expo · TypeScript · Supabase</sub></p>
+<p><a href="https://holdout.hamitcf.com/">Live</a> · <a href="https://hamitcf.com/projects/holdout">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamitcf.com/projects/relay"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/relay-dark.gif">
+  <img src="assets/relay-light.gif" alt="Pixel art of two receptionists passing a shift note outside a hotel" width="100%">
+</picture></a>
+<h3>Relay</h3>
+<sub>SaaS platform · Hospitality</sub>
+<p>A hotel operating system for shift handovers, rosters, maintenance and team messaging, so a promise made at 2 a.m. reaches the morning shift.</p>
+<p><sub>React · TypeScript · Firebase · Playwright</sub></p>
+<p><a href="https://relay.hamitcf.com">Live</a> · <a href="https://hamitcf.com/projects/relay">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hamitcf.com/projects/wander-wave-travel"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wander-wave-dark.gif">
+  <img src="assets/wander-wave-light.gif" alt="Pixel art of a wooden gulet sailing across Antalya bay towards a map pin" width="100%">
+</picture></a>
+<h3>Wander Wave Travel</h3>
+<sub>Web platform · Travel</sub>
+<p>Tours, activities, hotels and transfers around Antalya in one catalogue, ending in a WhatsApp or quote request.</p>
+<p><sub>Next.js · TypeScript · Supabase · Vitest</sub></p>
+<p><a href="https://www.wanderwavetour.com/">Live</a> · <a href="https://hamitcf.com/projects/wander-wave-travel">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamitcf.com/projects/opit"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/opit-dark.gif">
+  <img src="assets/opit-light.gif" alt="Pixel art of a lone figure on a ridge looking up at a solar eclipse" width="100%">
+</picture></a>
+<h3>OPIT</h3>
+<sub>Media website · Culture</sub>
+<p>A philosophy and psychology media platform in Russian and English, with n8n workflows that move new writing towards publication.</p>
+<p><sub>JavaScript · Vercel Functions · n8n</sub></p>
+<p><a href="https://opit.hamitcf.com">Live</a> · <a href="https://hamitcf.com/projects/opit">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hamitcf.com/projects/grably"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grably-dark.gif">
+  <img src="assets/grably-light.gif" alt="Pixel art of a lime claw lifting a photo out of the sea" width="100%">
+</picture></a>
+<h3>Grably</h3>
+<sub>Mobile utility · Media saving</sub>
+<p>An iOS Shortcut that saves supported public posts from Instagram, TikTok and YouTube to Photos, straight from the Share menu.</p>
+<p><sub>Apple Shortcuts · Cloudflare</sub></p>
+<p><a href="https://grably.hamitcf.com">Live</a> · <a href="https://hamitcf.com/projects/grably">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamitcf.com/ai-training"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-training-dark.gif">
+  <img src="assets/ai-training-light.gif" alt="Pixel art of a trainer and a robot by the sea, comparing a good picture of a boat with a broken one" width="100%">
+</picture></a>
+<h3>AI training &amp; evaluation</h3>
+<sub>Freelance · 2+ years</sub>
+<p>I train and evaluate AI models through Outlier (Scale AI) and Upwork, in audio, images and Turkish.</p>
+<p><sub>Audio · Images · Turkish</sub></p>
+<p><a href="https://hamitcf.com/ai-training">More about this work</a></p>
+</td>
+</tr>
+</table>
+
+## What I work with
+
+| | |
+|---|---|
+| **Interfaces** | React, Next.js, React Native, Motion |
+| **Backend** | Node.js, Supabase, Firebase, API design |
+| **Testing** | Playwright, Vitest, Testing Library |
+| **Automation** | Vercel, CI/CD, n8n, Observability |
+| **AI training** | Audio, images and Turkish, via Outlier (Scale AI) |
+
+## Writing
+
+- [Engineering the Cyber-Concierge Aesthetic](https://hamitcf.com/blog/engineering-the-cyber-concierge-aesthetic): where glass, light and motion belong on a hotel night shift.
+- [Scaling Firebase for Multi-Tenant SaaS](https://hamitcf.com/blog/scaling-firebase-for-multi-tenant-saas): a Firestore design exercise for a hotel handover.
+- [From Idea to Shipped Product](https://hamitcf.com/blog/from-idea-to-shipped-product): a practical way to decide what belongs in the first release.
+
+## Let’s talk
+
+I’m open to remote work and new projects. [Send me a message](https://hamitcf.com/contact).
